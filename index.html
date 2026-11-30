@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7ef">
+  <title>¡Nos casamos! | Cecilia & Stefano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><span>CELEBRAMOS EL AMOR</span><span class="topbar-mark">C <i>&</i> S</span></header>
+  <main>
+    <section class="hero section-pad">
+      <p class="eyebrow">¡Nos casamos!</p>
+      <h1><span data-field="brideShort">Cecilia</span><em>&</em><span data-field="groomShort">Stefano</span></h1>
+      <p class="listen">Presiona el <span>♥</span> para escuchar nuestra canción</p>
+      <button class="music-toggle" id="musicToggle" aria-label="Reproducir música"><span class="music-icon">♫</span><span id="musicLabel">Reproducir canción</span></button>
+      <audio id="weddingAudio" loop></audio>
+      <figure class="photo hero-photo"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1400&q=85" alt="Pareja de novios en su boda"></figure>
+      <p class="intro-copy">Hay momentos en la vida que son especiales por sí solos, pero compartirlos con las personas que queremos, los convierte en momentos inolvidables.</p>
+      <div class="sprig">❧</div>
+    </section>
+
+    <section class="parents section-pad reveal">
+      <div class="ornament">♧</div>
+      <p class="script">Con la bendición de Dios y<br> nuestras queridas familias</p>
+      <div class="family-grid">
+        <div><small>Padres de la novia</small><p data-field="brideParents">Luis Fernando Ramos Salazar<br>Valeria Sánchez Alarcón</p></div>
+        <div><small>Padres del novio</small><p data-field="groomParents">Carlos Paredes Villanueva<br>Mariana Torres Gutiérrez</p></div>
+      </div>
+      <div class="godparent-icon">♙</div>
+      <p class="script">Padrinos de aros</p>
+      <p data-field="ringGodparents">Alonso Solís Sánchez</p>
+      <figure class="photo couple-photo"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85" alt="Fotografía de pareja"></figure>
+    </section>
+
+    <section class="date-section section-pad reveal">
+      <div class="rings">♧ <span>♡</span></div>
+      <p class="script">Tenemos el agrado de invitarlos<br>a nuestra boda</p>
+      <div class="date-card">
+        <span class="weekday" data-field="weekday">MARTES</span>
+        <span class="month" data-field="month">FEBRERO</span>
+        <strong data-field="day">09</strong>
+        <span class="year" data-field="year">2027</span>
+      </div>
+      <p class="script countdown-title">Faltan</p>
+      <div class="countdown" id="countdown">
+        <div><strong id="days">000</strong><small>DÍAS</small></div><b>:</b>
+        <div><strong id="hours">00</strong><small>HORAS</small></div><b>:</b>
+        <div><strong id="minutes">00</strong><small>MINUTOS</small></div><b>:</b>
+        <div><strong id="seconds">00</strong><small>SEGUNDOS</small></div>
+      </div>
+    </section>
+
+    <section class="event-section section-pad reveal">
+      <article class="event">
+        <div class="line-icon">⌂</div><p class="script">Ceremonia Religiosa</p>
+        <p class="event-time">Hora: <span data-field="ceremonyTime">16:30</span> p. m.</p>
+        <p data-field="church">Parroquia Nuestra Señora<br>Av. Central 458, Distrito Nuevo</p>
+        <a class="map-button" data-map="church" href="https://maps.google.com/?q=Parroquia+Nuestra+Senora+Lima" target="_blank" rel="noopener">♥ &nbsp; Ver mapa</a>
+      </article>
+      <figure class="photo event-photo"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=85" alt="Decoración de ceremonia"></figure>
+      <article class="event">
+        <div class="line-icon">♧</div><p class="script">Recepción</p>
+        <p class="event-time">Hora: <span data-field="receptionTime">18:30</span> p. m.</p>
+        <p data-field="venue">Jardín Los Olivos<br>Av. Central 458, Distrito Nuevo</p>
+        <a class="map-button" data-map="venue" href="https://maps.google.com/?q=Jardin+de+eventos+Lima" target="_blank" rel="noopener">♥ &nbsp; Ver mapa</a>
+      </article>
+    </section>
+
+    <section class="dress section-pad reveal">
+      <div class="line-icon">♧</div><p class="script">Dresscode</p>
+      <p class="dress-word">FORMAL</p>
+      <div class="dress-figures"><span>♟</span><span>♟</span></div>
+      <p>Damas: Vestido largo (No blanco, no verde)<br>Caballeros: Traje formal</p>
+    </section>
+
+    <section class="timeline-section section-pad reveal">
+      <p class="script">Itinerario</p>
+      <div class="timeline">
+        <div class="timeline-item"><span class="timeline-icon">⌂</span><div><b>Ceremonia religiosa</b><small>16:30 P.M.</small></div></div>
+        <div class="timeline-item"><span class="timeline-icon">♥</span><div><b>Recepción</b><small>18:30 P.M.</small></div></div>
+        <div class="timeline-item"><span class="timeline-icon">♧</span><div><b>Cena</b><small>20:00 P.M.</small></div></div>
+        <div class="timeline-item"><span class="timeline-icon">♫</span><div><b>Baile</b><small>21:00 P.M.</small></div></div>
+      </div>
+      <figure class="photo timeline-photo"><img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1200&q=85" alt="Novios celebrando"></figure>
+    </section>
+
+    <section class="gifts section-pad reveal">
+      <div class="line-icon">♧</div><p class="script">Regalos</p>
+      <p>El mejor regalo que estás presente en este día tan esperado, pero si deseas hacernos un obsequio tenemos estas opciones:</p>
+      <small>Número de cuenta:</small>
+      <a class="map-button" data-link="account" href="#" target="_blank" rel="noopener">▤ &nbsp; Click aquí</a>
+      <small>Regalos en recepción:</small>
+      <a class="map-button" data-link="gifts" href="#" target="_blank" rel="noopener">♥ &nbsp; Click aquí</a>
+      <p class="script no-kids">No niños</p>
+      <p>Queremos que todos disfruten sin preocupaciones, por lo que la celebración será solo para adultos.</p>
+    </section>
+
+    <section class="rsvp section-pad reveal">
+      <div class="line-icon">♡</div><p class="script">Confirmación de asistencia</p>
+      <p>Tu presencia es muy importante para nosotros. Por favor, confirma tu asistencia lo antes posible.</p>
+      <a class="map-button whatsapp" data-whatsapp="bride" href="#" target="_blank" rel="noopener">◉ &nbsp; Número de la novia</a>
+      <a class="map-button whatsapp" data-whatsapp="groom" href="#" target="_blank" rel="noopener">◉ &nbsp; Número del novio</a>
+      <figure class="photo final-photo"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1400&q=85" alt="Pareja de novios"></figure>
+      <div class="monogram">C <span>&</span> S</div>
+      <p class="closing">Con mucha ilusión queremos vivir este momento rodeados de personas que han formado parte de nuestra historia.<br>Será un honor contar con tu presencia.</p>
+      <p class="script end">¡Te esperamos!</p>
+    </section>
+  </main>
+  <footer>HECHO CON AMOR <span>♡</span> · INVITACIÓN DE DEMOSTRACIÓN</footer>
+  <script src="script.js"></script>
+</body>
+</html>
