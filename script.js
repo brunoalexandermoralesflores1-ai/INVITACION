@@ -16,7 +16,7 @@ const WEDDING = {
   giftsLink: "#",
   brideWhatsapp: "", // Ejemplo: 51987654321 (código país + número, sin + ni espacios)
   groomWhatsapp: "",
-  musicFile: "" // Ruta a un MP3 local, por ejemplo: assets/cancion.mp3
+  musicFile: "assets/cancion.mp3" // Ruta a un MP3 local, por ejemplo: assets/cancion.mp3
 };
 
 const $ = (s) => document.querySelector(s);
