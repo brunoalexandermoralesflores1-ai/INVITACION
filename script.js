@@ -17,7 +17,7 @@ const WEDDING = {
   giftAddresses: "Ayacucho #1056 – José L. Ortiz - Chiclayo|Calle Santa Rosa #463 - Picsi",
   brideWhatsapp: "",
   groomWhatsapp: "",
-  musicFile: ""
+  musicFile: "cancion.mp3"
 };
 const $ = s => document.querySelector(s);
 const set = (name, value) => document.querySelectorAll(`[data-field="${name}"]`).forEach(el => {
