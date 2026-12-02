@@ -4,7 +4,7 @@ const WEDDING = {
   groom: "Osmar",
   date: "2027-01-16T14:00:00", // Cuenta regresiva hasta la ceremonia civil
   brideParents: "José Yrene Ypanaque Reyes †|Carmen Rosa Flores Serna",
-  groomParents: "Juan---- Espino Vásquez|Rosa Marcelo Gonzáles",
+  groomParents: "Juan Espino Vásquez|Rosa Marcelo Gonzáles",
   ringGodparents: "Juan Manuel Espino Marcelo|Zayra Del Rosario Mendoza Fernández de Espino",
   witnesses: "Gregorio Marcelo Gonzáles|Marylin Espinoza Balvin",
   bouquetGodmother: "Milagros Natali Ypanaque Flores",
